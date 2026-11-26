@@ -16,7 +16,7 @@
     "dec": 20.01,
     "ra_dec_error": 0.9,
     "containment_probability": 0.5,
-    "systematic_included": "true",
+    "systematic_included": true,
     "healpix_url": "https://opendata.km3net.de/",
     "far": 8.029e-8,
     "p_astro": 0.45,
