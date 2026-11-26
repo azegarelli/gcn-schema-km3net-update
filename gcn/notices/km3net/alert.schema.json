@@ -44,6 +44,10 @@
         { "$ref": "../core/Localization.schema.json" }
       ],
       "properties": {
+        "event_id": {
+          "type": "string",
+          "description": "Unique KM3NeT event identifier."
+        },
         "prob_evt_topology": {
           "enum": ["track", "starting track", "shower"],
           "description": "Best reconstructed topology, possible to acknowledge if track starts inside the detector volume."
